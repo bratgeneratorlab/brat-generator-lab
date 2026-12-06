@@ -1,2 +1,1 @@
-# brat-generator-lab
-Free Brat Text &amp; Album Cover Maker — No Watermark
+Brat Generator Lab is a free online tool that turns any text into the iconic Brat album cover style — lowercase text on the signature brat green (#8ACE00). Choose from presets including 1080x1080, 1080x1920 and print-ready 3000x3000, adjust colors and styles, and download as PNG, JPG, WebP or transparent PNG. Try it free: https://bratgeneratorlab.com/
